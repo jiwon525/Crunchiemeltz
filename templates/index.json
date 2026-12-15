@@ -151,12 +151,6 @@
     "video_carousel_aQgK4L": {
       "type": "video-carousel",
       "blocks": {
-        "carousel_video_eLNnzX": {
-          "type": "carousel_video",
-          "settings": {
-            "media": ""
-          }
-        },
         "carousel_video_9eQGNB": {
           "type": "carousel_video",
           "settings": {
@@ -186,15 +180,21 @@
           "settings": {
             "media": "https://cdn.shopify.com/videos/c/vp/42bcd7293fde4ca8a9371be69a7d5a99/42bcd7293fde4ca8a9371be69a7d5a99.HD-720p-4.5Mbps-105221338.mp4"
           }
+        },
+        "carousel_video_eLNnzX": {
+          "type": "carousel_video",
+          "settings": {
+            "media": "https://cdn.shopify.com/videos/c/vp/81b4b79e1fda401fa1200e7bf19a1377/81b4b79e1fda401fa1200e7bf19a1377.HD-720p-4.5Mbps-105221337.mp4"
+          }
         }
       },
       "block_order": [
-        "carousel_video_eLNnzX",
         "carousel_video_9eQGNB",
         "carousel_video_eT4HJe",
         "carousel_video_zPHxmV",
         "carousel_video_qa4eQT",
-        "carousel_video_UYac6K"
+        "carousel_video_UYac6K",
+        "carousel_video_eLNnzX"
       ],
       "name": "Videos Slider",
       "settings": {
