@@ -217,6 +217,52 @@
     },
     "video_carousel_new_tab_M3XzBi": {
       "type": "video-carousel-new-tab",
+      "blocks": {
+        "video_8ia94k": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/b23a07928bc149d2b2600160b3002a96/b23a07928bc149d2b2600160b3002a96.HD-720p-4.5Mbps-105221339.mp4"
+          }
+        },
+        "video_zrytnT": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/362cec79f13346a4bfa93f09efa0bd15/362cec79f13346a4bfa93f09efa0bd15.HD-720p-4.5Mbps-105221336.mp4"
+          }
+        },
+        "video_aAAmyG": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/42bcd7293fde4ca8a9371be69a7d5a99/42bcd7293fde4ca8a9371be69a7d5a99.HD-720p-4.5Mbps-105221338.mp4"
+          }
+        },
+        "video_rArQKz": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/81b4b79e1fda401fa1200e7bf19a1377/81b4b79e1fda401fa1200e7bf19a1377.HD-720p-4.5Mbps-105221337.mp4"
+          }
+        },
+        "video_mjRjb3": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/f9e607d84326412798161beac91f19b5/f9e607d84326412798161beac91f19b5.HD-720p-4.5Mbps-105221335.mp4"
+          }
+        },
+        "video_haM6K3": {
+          "type": "video",
+          "settings": {
+            "video_url": "https://cdn.shopify.com/videos/c/vp/b428f921c0df4288b4f0f9c492d02e1f/b428f921c0df4288b4f0f9c492d02e1f.HD-720p-4.5Mbps-105220125.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "video_8ia94k",
+        "video_zrytnT",
+        "video_aAAmyG",
+        "video_rArQKz",
+        "video_mjRjb3",
+        "video_haM6K3"
+      ],
       "name": "Video Carousel (New Tab)",
       "settings": {
         "section_heading": "Videos",
