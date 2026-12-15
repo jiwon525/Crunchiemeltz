@@ -151,38 +151,45 @@
     "video_carousel_aQgK4L": {
       "type": "video-carousel",
       "blocks": {
+        "carousel_video_eLNnzX": {
+          "type": "carousel_video",
+          "settings": {
+            "media": ""
+          }
+        },
         "carousel_video_9eQGNB": {
           "type": "carousel_video",
           "settings": {
-            "media": "https://cdn.shopify.com/videos/c/o/v/b05443156c5e4b6cb84ce68e2ba375bc.mov"
+            "media": "https://cdn.shopify.com/videos/c/vp/b428f921c0df4288b4f0f9c492d02e1f/b428f921c0df4288b4f0f9c492d02e1f.HD-720p-4.5Mbps-105220125.mp4"
           }
         },
         "carousel_video_eT4HJe": {
           "type": "carousel_video",
           "settings": {
-            "media": "https://cdn.shopify.com/videos/c/o/v/ac21774d6b964860b238cc7cc0809ef9.mov"
+            "media": "https://cdn.shopify.com/videos/c/vp/f9e607d84326412798161beac91f19b5/f9e607d84326412798161beac91f19b5.HD-720p-4.5Mbps-105221335.mp4"
           }
         },
         "carousel_video_zPHxmV": {
           "type": "carousel_video",
           "settings": {
-            "media": "https://cdn.shopify.com/videos/c/o/v/68fd8dc518434440a05095a8450f5817.mov"
+            "media": "https://cdn.shopify.com/videos/c/vp/b23a07928bc149d2b2600160b3002a96/b23a07928bc149d2b2600160b3002a96.HD-720p-4.5Mbps-105221339.mp4"
           }
         },
         "carousel_video_qa4eQT": {
           "type": "carousel_video",
           "settings": {
-            "media": "https://cdn.shopify.com/videos/c/o/v/a252542cefba454d9ccbda46beabb1eb.mov"
+            "media": "https://cdn.shopify.com/videos/c/vp/362cec79f13346a4bfa93f09efa0bd15/362cec79f13346a4bfa93f09efa0bd15.HD-720p-4.5Mbps-105221336.mp4"
           }
         },
         "carousel_video_UYac6K": {
           "type": "carousel_video",
           "settings": {
-            "media": "https://cdn.shopify.com/videos/c/o/v/cb8191ff965043968d402acabe8289ab.mov"
+            "media": "https://cdn.shopify.com/videos/c/vp/42bcd7293fde4ca8a9371be69a7d5a99/42bcd7293fde4ca8a9371be69a7d5a99.HD-720p-4.5Mbps-105221338.mp4"
           }
         }
       },
       "block_order": [
+        "carousel_video_eLNnzX",
         "carousel_video_9eQGNB",
         "carousel_video_eT4HJe",
         "carousel_video_zPHxmV",
@@ -262,6 +269,7 @@
         "video_mjRjb3",
         "video_haM6K3"
       ],
+      "disabled": true,
       "name": "Video Carousel (New Tab)",
       "settings": {
         "section_heading": "Videos",
